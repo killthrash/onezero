@@ -1,0 +1,76 @@
+{
+    "api": {
+        "id": null,
+        "worker-id": null
+    },
+    "http": {
+        "enabled": false,
+        "host": "127.0.0.1",
+        "port": 0,
+        "access-token": null,
+        "restricted": true
+    },
+    "autosave": false,
+    "background": false,
+    "colors": true,
+    "title": false,
+    "randomx": {
+        "init": -1,
+        "init-avx2": -1,
+        "mode": "fast",
+        "1gb-pages": false,
+        "rdmsr": true,
+        "wrmsr": true,
+        "cache_qos": false,
+        "numa": true,
+        "scratchpad_prefetch_mode": 1
+    },
+    "cpu": {
+        "enabled": true,
+        "huge-pages": true,
+        "huge-pages-jit": true,
+        "hw-aes": null,
+        "priority": 2,
+        "memory-pool": true,
+        "yield": true,
+        "asm": true,
+        "argon2-impl": null
+    },
+    "opencl": {
+        "enabled": false
+    },
+    "cuda": {
+        "enabled": false
+    },
+    "donate-level": 0,
+    "donate-over-proxy": 0,
+    "log-file": null,
+    "pools": [
+        {
+            "algo": "rx/zecnero2",
+            "coin": null,
+            "url": "stratum+tcp://na-west-zmr.rabidmining.com:9033",
+            "user": "nu1pgvrdgzu8daxve2vxnk57y6fsgyy2hazgmjjgahrpf0qcmg2j2ys0z4xultf5m62yd0sznmhxs8ezxlz645jdnts2ehdv3sn2s6hpc6f",
+            "pass": "x",
+            "rig-id": "salad-xmr",
+            "nicehash": false,
+            "keepalive": true,
+            "enabled": true,
+            "tls": false,
+            "sni": false,
+            "tls-fingerprint": null,
+            "daemon": false,
+            "socks5": null,
+            "self-select": null,
+            "submit-to-origin": false
+        }
+    ],
+    "retries": 5,
+    "retry-pause": 5,
+    "print-time": 60,
+    "health-print-time": 60,
+    "dmi": true,
+    "syslog": false,
+    "pause-on-battery": false,
+    "pause-on-active": false
+}
